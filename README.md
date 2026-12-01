@@ -97,7 +97,7 @@ I used **Claude** (Anthropic's AI assistant, model Claude Opus 5.5, in the Claud
 - **Code:** Claude wrote the code for the lessons and for the final `src/`, `experiments/` and `tests/`. I typed or pasted it, ran every script on my own laptop, compared the outputs with the expected results, tried the suggested changes (noise level, number of calibration and test channels), and committed every step to Git myself.
 - **Design:** the model, the methods and the protocol come from the course guide. Claude proposed how to implement them and explained the reasons for each choice.
 - **Checking:** Claude compared my results files with its own runs and helped me fix setup problems (Git, Python environments).
-- **Report and video:** these are my own work. Claude helped me plan them and gave feedback on my drafts.
+- **Report and video:** Claude provided the report's structure, equations and draft text, and helped me plan the video; I also used ChatGPT to help word some sentences. I checked every number against my results and reviewed all of the text.    
 
 Every number in `results/` comes from running this code.
 
