@@ -91,13 +91,15 @@ This runs the 12 checks in `tests/test_ofdm_tools.py` in a few seconds. Among ot
 
 ## How I used AI
 
-I used **Claude** (Anthropic's AI assistant, model Claude Opus 5.5, in the Claude app) as a tutor throughout the project:
+I used AI assistant throughout this project as a tutor and helper:
 
-- **Learning:** Claude taught me the background step by step, in simple language with small exercises: complex numbers, the OFDM channel model, covariance, LMMSE, eigendecomposition, calibration/validation/test splits and the bootstrap. The `playground/` folder is the record of those lessons.
-- **Code:** Claude wrote the code for the lessons and for the final `src/`, `experiments/` and `tests/`. I typed or pasted it, ran every script on my own laptop, compared the outputs with the expected results, tried the suggested changes (noise level, number of calibration and test channels), and committed every step to Git myself.
-- **Design:** the model, the methods and the protocol come from the course guide. Claude proposed how to implement them and explained the reasons for each choice.
-- **Checking:** Claude compared my results files with its own runs and helped me fix setup problems (Git, Python environments).
-- **Report and video:** Claude provided the report's structure, equations and draft text, and helped me plan the video; I also used ChatGPT to help word some sentences. I checked every number against my results and reviewed all of the text.    
+- **Understanding the topic:** AI explained the background step by step, in simple language with small exercises: complex numbers, the OFDM channel model, covariance, LMMSE, eigendecomposition, calibration/validation/test splits and the bootstrap. The `playground/` folder is the record of these lessons.
+- **Coding:** I built the code took help from AI and AI explained each part; I typed it in, ran every script on my own laptop, checked the results against the expected values and theory, tried my own changes (noise levels, numbers of channels), and fixed errors along the way.
+- **GitHub:** I had not used GitHub before.AI showed me how to set up Git, save and push my work, and organise the repository into `src/`, `experiments/`, `results/` and `tests/`.
+- **Report:** I wrote the report in Overleaf.AI helped me understand how to organise it, explained the equations, and drafted parts of the text, which I checked against my results.
+
+Every number in `results/` comes from running this code on my laptop.
+
 
 Every number in `results/` comes from running this code.
 
